@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>Python Вместе</title>
+<style>html{color-scheme:dark;font:16px/1.5 system-ui;background:#111622;color:#eef1fa}body{display:grid;place-items:center;min-height:90vh;margin:0}main{padding:24px}a{color:#83ecc0}</style></head>
+<body><main><h1>Python Вместе</h1><p><a id="open" href="https://python.48.102.7.233.sslip.io/">Открыть песочницу</a></p></main>
+<script>
+const link = document.getElementById('open');
+const room = new URLSearchParams(location.search).get('room');
+if (/^[a-f0-9]{32}$/.test(room || '')) link.href += '?room=' + room;
+location.replace(link.href);
+</script>
+</body></html>
